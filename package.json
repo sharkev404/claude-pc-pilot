@@ -1,0 +1,29 @@
+{
+  "name": "claude-pc-pilot",
+  "version": "0.1.0",
+  "description": "Skill para Claude Code: control total de la computadora (mouse, teclado, apps, screenshots). Claude Code es el cerebro — no requiere API externa.",
+  "main": "lib/input.js",
+  "scripts": {
+    "screenshot": "node scripts/screenshot.js",
+    "click": "node scripts/click.js",
+    "type": "node scripts/type.js",
+    "key": "node scripts/key.js",
+    "scroll": "node scripts/scroll.js",
+    "open": "node scripts/open.js"
+  },
+  "keywords": [
+    "claude-code",
+    "skill",
+    "computer-use",
+    "automation",
+    "jarvis"
+  ],
+  "author": "Kev",
+  "license": "MIT",
+  "dependencies": {
+    "@nut-tree-fork/nut-js": "^4.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

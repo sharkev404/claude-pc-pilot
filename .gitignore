@@ -1,0 +1,8 @@
+node_modules/
+logs/*.jsonl
+logs/*.png
+logs/*.log
+*.png
+!docs/*.png
+.DS_Store
+Thumbs.db
