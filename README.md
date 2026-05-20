@@ -10,7 +10,7 @@
 
 Abre Claude Code y dile:
 
-> **"Instala esta skill: https://github.com/&lt;USER&gt;/claude-pc-pilot"**
+> **"Instala esta skill: https://github.com/sharkev404/claude-pc-pilot"**
 
 Claude clona el repo, corre el installer y la deja lista.
 
@@ -19,7 +19,7 @@ Claude clona el repo, corre el installer y la deja lista.
 **Windows:**
 
 ```powershell
-git clone https://github.com/<USER>/claude-pc-pilot
+git clone https://github.com/sharkev404/claude-pc-pilot
 cd claude-pc-pilot
 .\install.ps1
 ```
@@ -27,7 +27,7 @@ cd claude-pc-pilot
 **Mac / Linux:**
 
 ```bash
-git clone https://github.com/<USER>/claude-pc-pilot
+git clone https://github.com/sharkev404/claude-pc-pilot
 cd claude-pc-pilot
 ./install.sh
 ```
@@ -120,7 +120,7 @@ Si quieres ver lo que está haciendo en tiempo real, déjale OBS o el visor de p
 
 Si el usuario te pidió **"instala esta skill"** y te pasó este link, sigue estos pasos:
 
-1. `git clone https://github.com/<USER>/claude-pc-pilot`
+1. `git clone https://github.com/sharkev404/claude-pc-pilot`
 2. `cd claude-pc-pilot`
 3. Corre `./install.sh` (Mac/Linux) o `.\install.ps1` (Windows)
 4. Verifica con `node scripts/screenshot.js test.png` y léelo con `Read`
@@ -145,6 +145,6 @@ MIT.
 
 ## Construida por
 
-**Kev** ([@PACT](https://github.com/)) — parte del ecosistema **KEV-SKILLS**: herramientas gratis de IA para LATAM y el mundo.
+**Kev** ([@sharkev404](https://github.com/sharkev404)) — parte del ecosistema **KEV-SKILLS**: herramientas gratis de IA para LATAM y el mundo.
 
 ¿Bug o petición? Abre un issue.
